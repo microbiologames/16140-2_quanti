@@ -68,6 +68,7 @@ URL une fois activé : `https://microbiologames.github.io/16140-2_quanti/`
 
 | Fichier | Contenu |
 |---|---|
+| [`CLAUDE.md`](CLAUDE.md) | Point d'entrée pour une session Claude Code : règles, commandes, pièges |
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Choix techniques et structure du code |
 | [`docs/ROADMAP.md`](docs/ROADMAP.md) | Étapes de développement |
 | [`docs/MATLAB_PARITY.md`](docs/MATLAB_PARITY.md) | L'algorithme à reproduire, et la vérification de parité |
